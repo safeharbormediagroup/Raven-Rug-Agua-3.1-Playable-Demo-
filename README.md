@@ -22,7 +22,10 @@ All financial activity is simulated.
 Real merchant integration is under development.
 Merchant concepts do not imply official partnerships.
 
----
+rosebud was mainly used for the sketch concepts only // we have a unreplicable creative educational life changing backend 
+--- so please save the ohh it's made with AI for someone who's a hater 
+
+
 
 ### Copyright & Commercial Licensing
 
@@ -41,7 +44,6 @@ Third-party materials remain subject to their respective licenses.
 ---
 
 PULSUS TECHNOLOGIAE 8 
-
 
 
 
