@@ -22,14 +22,18 @@ All financial activity is simulated.
 Real merchant integration is under development.
 Merchant concepts do not imply official partnerships.
 
-rosebud was mainly used for the sketch concepts only // we have a unreplicable creative educational life changing backend 
---- so please save the ohh it's made with AI for someone who's a hater 
+Development & Research
+
+Rosebud was only primarily and slightly used during early visual prototyping. Raven Rug's educational framework, financial strategy research, Hunter architecture and proposed Autopilot systems were developed through independent engineering and experimentation.
+Raven Rug represents the playable front end of a much larger research initiative exploring financial education, millisecond-scale market intelligence and neighborhood economic participation.
+The proprietary Hunter backend remains privately maintained and is undergoing final coordinated research testing.
 
 
 
 ### Copyright & Commercial Licensing
 
-© 2026 PULSE 8 Technologies — All Rights Reserved.
+© PULSUS TECHNOLOGIAE 8 X Safe Harbor Foundation x Peace Love Light 
+ — All Rights Reserved.
 
 The game, original characters, proprietary systems and future
 official deployments are protected under applicable copyright
@@ -43,7 +47,7 @@ Third-party materials remain subject to their respective licenses.
 
 ---
 
-PULSUS TECHNOLOGIAE 8 
+ 
 
 
 
